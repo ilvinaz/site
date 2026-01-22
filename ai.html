@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сайт о себе</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Segoe+UI:wght@300;400;600&display=swap">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        a {
+            text-decoration: none;
+        }
+    </style>
+    <link rel="stylesheet" href="static/styles/style.css?v=3">
+</head>
+<body>
+    <header>
+        <img src="./static/images/icon.svg" alt="">
+        <nav>
+            <ul>
+                <li><a href="index.html">Обо мне</a></li>
+                <li><a href="photo.html">Мои работы</a></li>
+                <li><a href="ai.html" class="active">Нейросети</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="ai-intro">
+            <div class="hero-content">
+                <h1>Нейросети в нашей жизни</h1>
+                <p class="subtitle">Искусственный интеллект уже не фантастика, а часть повседневности. Рассмотрим, что представляют из себя нейросети и как они могут облегчить нашу жизнь.</p>
+                <div class="path-container2">
+                    <div class="path-dots2">
+                        <div class="path-dot2"><img src="./static/images/dot2-2.svg" alt=""></div>
+                        <div class="path-dot2"><img src="./static/images/dot2-2.svg" alt=""></div>
+                        <div class="path-dot2-active"><img src="./static/images/dot2-1.svg" alt=""></div>
+                    </div>
+                    <div class="path-line2"></div>
+            </div>
+        </section>
+
+        <section class="ai-section">
+            <h2>Что такое нейросеть?</h2>
+            <div class="ai-content">
+                <img src="static/images/ai.png" alt="ИИ и мозг" class="ai-image">
+                <div class="ai-text">
+                    <p class="aitext">Нейросеть — это тип машинного обучения, при котором компьютерная программа имитирует работу человеческого мозга. Подобно тому, как нейроны в мозге передают сигналы друг другу, в нейросети информацией обмениваются вычислительные элементы.</p>
+                    <p>Идею нейронных сетей впервые предложили исследователи из Чикагского университета Уоррен Маккалоу и Уолтер Питтс в 1944 году.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="ai-how-it-works">
+            <h2>Как работает нейросеть</h2>
+            <div class="how-it-works-content">
+                <div class="how-it-works-text">
+                    <p>Каждая нейронная сеть состоит из искусственных нейронов, которые имитируют работу человеческих. Это программные модули или узлы, которые взаимодействуют и обмениваются информацией для решения задачи.</p>
+
+                    <p>Базовая нейронная сеть содержит три слоя искусственных нейронов:</p>
+
+                    <div class="network-layers">
+                        <div class="layer">
+                            <h4>Входной слой</h4>
+                            <p>Обрабатывает информацию извне, анализирует или классифицирует ее и передает на следующий слой</p>
+                        </div>
+
+                        <div class="layer">
+                            <h4>Скрытый слой</h4>
+                            <p>Анализирует выходные данные предыдущего слоя, обрабатывает их и передает дальше (может быть несколько таких слоев)</p>
+                        </div>
+
+                        <div class="layer">
+                            <h4>Выходной слой</h4>
+                            <p>Выдает окончательный результат после обработки всех данных</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="evolution-section">
+            <div class="section-header">
+                <h2>Эволюция нейросетей: от перцептрона до GPT</h2>
+            </div>
+
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-year">1958</div>
+                    <div class="timeline-content">
+                        <h3>Перцептрон Розенблатта</h3>
+                        <p>Первая искусственная нейронная сеть, способная к обучению. Могла распознавать простые геометрические фигуры.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-year">1986</div>
+                    <div class="timeline-content">
+                        <h3>Обратное распространение</h3>
+                        <p>Прорыв в обучении многослойных сетей. Алгоритм стал основой для современных нейросетей.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-year">2012</div>
+                    <div class="timeline-content">
+                        <h3>AlexNet</h3>
+                        <p>Сверточная нейросеть, совершившая прорыв в распознавании изображений. Победила в конкурсе ImageNet с точностью 85%.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-year">2017</div>
+                    <div class="timeline-content">
+                        <h3>Трансформеры</h3>
+                        <p>Архитектура, лежащая в основе современных языковых моделей. Позволила обрабатывать длинные последовательности текста.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-year">2020</div>
+                    <div class="timeline-content">
+                        <h3>GPT-3</h3>
+                        <p>175-миллиардная языковая модель от OpenAI. Способна генерировать человеко-подобный текст, код и диалоги.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>© 2025</p>
+        <p>Связь со мной: <a href="mailto:ilvinaz_06@mail.ru">ilvinaz_06@mail.ru</a></p>
+    </footer>
+</body>
+</html>

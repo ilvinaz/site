@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сайт о себе</title>
+    <link rel="stylesheet" href="static/styles/style.css?v=1">
+</head>
+<body>
+    <header>
+        <img src="./static/images/icon.svg" alt="">
+        <nav>
+            <ul>
+                <li><a href="index.html" class="active">Обо мне</a></li>
+                <li><a href="photo.html">Мои работы</a></li>
+                <li><a href="ai.html">Нейросети</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <p class="subtitle">Я - студент 1 курса и начинающий <b>frontend-разработчик</b>. <br>
+                    Сайт создан в рамках учебной практики и используется для 
+                    демонстрации моих работ, навыков и увлечений.</p>
+                <div class="path-container">
+                    <div class="path-dots">
+                        <div class="path-dot-active"><img src="./static/images/dot-active.svg" alt=""></div>
+                        <div class="path-dot"><img src="./static/images/dot.svg" alt=""></div>
+                        <div class="path-dot"><img src="./static/images/dot.svg" alt=""></div>
+                    </div>
+                    <div class="path-line"></div>
+                </div>
+                <a href="#my-hobbies" class="cta-button">Подробнее</a>
+            </div>
+        </section>
+        <section class="hobbies" id="my-hobbies">
+            <h2>Мои основные увлечения</h2>
+            <div class="hobbies-grid">
+                <div class="hobby-card">
+                    <div class="hobby-icon">🎨</div>
+                    <h3>Дизайн</h3>
+                    <p>Увлекаюсь графическим и веб-дизайном на любительском уровне. Создаю афиши, сайты и логотипы.</p>
+                </div>
+
+                <div class="hobby-card">
+                    <div class="hobby-icon">💻</div>
+                    <h3>Программирование</h3>
+                    <p>Изучаю основы веб-разработки. В свободное время практикуюсь в вёрстке и разработке небольших проектов.</p>
+                </div>
+
+                <div class="hobby-card">
+                    <div class="hobby-icon">📸</div>
+                    <h3>Фото</h3>
+                    <p>Фотографирую природу и необычные моменты. Люблю экспериментировать с обработками и ракурсами.</p>
+                </div>
+            </div>
+
+            <div class="gallery-button">
+                <a href="photo.html" class="cta-button">
+                    Посмотреть работы
+                    <span class="arrow">→</span>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025</p>
+        <p>Связь со мной: <a href="mailto:ilvinaz_06@mail.ru">ilvinaz_06@mail.ru</a></p>
+    </footer>
+</body>
+</html>
+
